@@ -1,0 +1,7 @@
+month,deaths,strength_median,strength_low,strength_high,rate_median,rate_low,rate_high
+Floreal,1800.0,17551.0,14213.0,20899.0,10.8,9.0,13.5
+Prairial,3000.0,15751.0,12413.0,19099.0,20.3,16.5,26.5
+Messidor,4800.0,13754.0,10126.0,17422.0,40.5,31.1,57.9
+Thermidor,3959.7,9957.0,6289.0,13573.0,39.4,24.8,70.5
+Fructidor,4000.0,10042.0,5078.0,15321.0,41.0,28.8,82.8
+"Fructidor, to the Minister",3000.0,10042.0,5078.0,15321.0,29.3,20.8,56.3

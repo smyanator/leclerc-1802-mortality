@@ -1,0 +1,17 @@
+set,start,version,tolerance,matches,modern_runs,modern_matches,ifr_median,ifr_low,ifr_high,other_median,other_low,other_high,other_if_modern_median,other_if_modern_low,other_if_modern_high
+all fatality,high,one epidemic,0.2,54601,38634,231,0.536,0.234,0.891,6.04,0.37,9.83,9.59,8.72,9.99
+all fatality,high,one epidemic,0.3,83652,38634,2046,0.538,0.162,0.893,6.13,0.38,9.85,9.36,7.58,9.98
+all fatality,high,four ports,0.2,49439,38560,201,0.569,0.241,0.918,6.25,0.42,9.86,9.69,8.73,9.98
+all fatality,high,four ports,0.3,76587,38560,1712,0.566,0.169,0.919,6.38,0.44,9.87,9.39,7.58,9.97
+all fatality,low,one epidemic,0.2,87176,38544,9104,0.415,0.061,0.885,6.42,0.42,9.84,8.73,6.26,9.93
+all fatality,low,one epidemic,0.3,128159,38544,16082,0.427,0.047,0.887,6.17,0.41,9.8,7.92,4.78,9.89
+all fatality,low,four ports,0.2,87811,38501,8557,0.443,0.061,0.907,6.68,0.47,9.87,8.82,6.27,9.95
+all fatality,low,four ports,0.3,129314,38501,15557,0.449,0.047,0.908,6.38,0.45,9.82,7.98,4.85,9.91
+modern fatality,high,one epidemic,0.2,37418,240000,37418,0.088,0.019,0.157,16.35,10.99,21.79,16.35,10.99,21.79
+modern fatality,high,one epidemic,0.3,57791,240000,57791,0.088,0.019,0.157,17.17,9.61,24.77,17.17,9.61,24.77
+modern fatality,high,four ports,0.2,37170,240000,37170,0.088,0.02,0.157,16.58,11.14,21.95,16.58,11.14,21.95
+modern fatality,high,four ports,0.3,57664,240000,57664,0.088,0.02,0.157,17.4,9.77,24.91,17.4,9.77,24.91
+modern fatality,low,one epidemic,0.2,38819,240000,38819,0.088,0.02,0.157,12.41,7.11,17.75,12.41,7.11,17.75
+modern fatality,low,one epidemic,0.3,59770,240000,59770,0.088,0.02,0.157,13.26,5.69,21.0,13.26,5.69,21.0
+modern fatality,low,four ports,0.2,38613,240000,38613,0.088,0.02,0.157,12.62,7.28,17.89,12.62,7.28,17.89
+modern fatality,low,four ports,0.3,59713,240000,59713,0.088,0.02,0.157,13.44,5.79,21.08,13.44,5.79,21.08

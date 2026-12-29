@@ -1,0 +1,14 @@
+name,lat,lon,kind,dx,dy,ha,source
+Le Cap,19.760,-72.200,rate,3,4,left,"Roussier 1937, 197, 242, 254"
+Môle Saint-Nicolas,19.805,-73.375,return,-6,0,right,"Roussier 1937, 220"
+Port-de-Paix,19.950,-72.830,return,1,-10,center,"Roussier 1937, 220"
+Le Borgne,19.850,-72.533,return,2,5,left,"Roussier 1937, 220"
+Port-Margot,19.750,-72.433,return,-5,0,right,"Roussier 1937, 220"
+Plaisance,19.600,-72.467,return,-5,-1,right,"Roussier 1937, 220"
+Fort-Liberté,19.668,-71.840,return,4,-8,right,"Roussier 1937, 220"
+Port-Républicain,18.536,-72.346,town,-6,4,right,"Monti 1972, 56"
+Saint-Marc,19.117,-72.700,town,5,-2,left,
+Gonaïves,19.446,-72.688,town,-5,-2,right,
+Jérémie,18.650,-74.117,town,0,5,center,
+Les Cayes,18.200,-73.750,town,-2,6,center,
+Jacmel,18.235,-72.537,town,0,5,center,

@@ -1,0 +1,33 @@
+version,scale,matches,modern_matches,ifr_median,ifr_low,ifr_high
+"reinforced, one epidemic",1.0,2319,0,0.789,0.507,0.942
+"reinforced, one epidemic",0.9,3624,0,0.718,0.419,0.935
+"reinforced, one epidemic",0.8,4575,0,0.622,0.334,0.912
+"reinforced, one epidemic",0.7,4544,6,0.512,0.254,0.838
+"reinforced, one epidemic",0.6,3724,52,0.406,0.181,0.721
+"reinforced, one epidemic",0.5,2642,148,0.313,0.136,0.583
+"reinforced, one epidemic",0.4,1649,301,0.233,0.092,0.449
+"reinforced, one epidemic",0.3,941,455,0.164,0.063,0.329
+"not reinforced, one epidemic",1.0,142,0,0.898,0.758,0.945
+"not reinforced, one epidemic",0.9,598,0,0.866,0.678,0.946
+"not reinforced, one epidemic",0.8,1731,0,0.839,0.61,0.945
+"not reinforced, one epidemic",0.7,3126,0,0.791,0.518,0.941
+"not reinforced, one epidemic",0.6,3565,0,0.701,0.426,0.929
+"not reinforced, one epidemic",0.5,2901,0,0.575,0.337,0.881
+"not reinforced, one epidemic",0.4,1949,0,0.433,0.227,0.762
+"not reinforced, one epidemic",0.3,1114,23,0.305,0.163,0.619
+"reinforced, four ports",1.0,2533,0,0.739,0.462,0.937
+"reinforced, four ports",0.9,3789,0,0.676,0.387,0.929
+"reinforced, four ports",0.8,4684,0,0.589,0.309,0.906
+"reinforced, four ports",0.7,4700,3,0.492,0.251,0.862
+"reinforced, four ports",0.6,3620,25,0.394,0.19,0.766
+"reinforced, four ports",0.5,2425,108,0.306,0.144,0.61
+"reinforced, four ports",0.4,1496,278,0.23,0.101,0.453
+"reinforced, four ports",0.3,786,408,0.157,0.068,0.318
+"not reinforced, four ports",1.0,554,0,0.846,0.651,0.946
+"not reinforced, four ports",0.9,1533,0,0.826,0.557,0.944
+"not reinforced, four ports",0.8,3290,0,0.79,0.506,0.943
+"not reinforced, four ports",0.7,4999,0,0.74,0.44,0.939
+"not reinforced, four ports",0.6,5493,0,0.66,0.355,0.93
+"not reinforced, four ports",0.5,4381,0,0.537,0.28,0.897
+"not reinforced, four ports",0.4,2812,15,0.409,0.202,0.785
+"not reinforced, four ports",0.3,1490,105,0.287,0.137,0.617

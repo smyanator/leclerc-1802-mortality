@@ -1,0 +1,7 @@
+change,runs,matches,modern_matches,ifr_median,ifr_low,ifr_high
+none,80000,736,0,0.792,0.521,0.936
+other losses up to 6.7 per 100 a month,80000,213,0,0.802,0.614,0.935
+other losses up to 20 per 100 a month,80000,1011,0,0.744,0.437,0.941
+reproduction number 2 to 5,80000,630,0,0.789,0.518,0.938
+interval coefficient of variation 0.5,80000,784,0,0.797,0.507,0.943
+interval 10 to 20 days,80000,592,0,0.822,0.544,0.943

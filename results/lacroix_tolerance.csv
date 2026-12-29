@@ -1,0 +1,13 @@
+version,tolerance,runs,matches,modern_matches,ifr_median,ifr_low,ifr_high,infected_median,infected_low,infected_high
+"reinforced, one epidemic",0.2,240000,512,0,0.822,0.568,0.944,0.654,0.53,0.784
+"reinforced, one epidemic",0.3,240000,2319,0,0.789,0.507,0.942,0.654,0.52,0.79
+"reinforced, one epidemic",0.4,240000,6964,0,0.743,0.411,0.939,0.654,0.503,0.799
+"not reinforced, one epidemic",0.2,240000,5,0,0.919,0.89,0.944,0.681,0.652,0.789
+"not reinforced, one epidemic",0.3,240000,142,0,0.898,0.758,0.945,0.677,0.599,0.786
+"not reinforced, one epidemic",0.4,240000,1113,0,0.856,0.646,0.946,0.677,0.548,0.811
+"reinforced, four ports",0.2,240000,599,0,0.754,0.524,0.939,0.649,0.553,0.78
+"reinforced, four ports",0.3,240000,2533,0,0.739,0.462,0.937,0.659,0.548,0.791
+"reinforced, four ports",0.4,240000,7347,0,0.711,0.38,0.936,0.662,0.54,0.796
+"not reinforced, four ports",0.2,240000,96,0,0.862,0.691,0.943,0.721,0.652,0.785
+"not reinforced, four ports",0.3,240000,554,0,0.846,0.651,0.946,0.72,0.632,0.82
+"not reinforced, four ports",0.4,240000,2660,0,0.822,0.547,0.944,0.715,0.592,0.843
